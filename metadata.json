@@ -1,0 +1,6 @@
+{
+  "name": "Melody",
+  "description": "A dark-themed Music Playlist Manager for exploring songs, curating persistent playlists, and controlling playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

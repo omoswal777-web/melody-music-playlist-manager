@@ -1,0 +1,128 @@
+[
+  {
+    "id": "song-01",
+    "title": "Midnight Circuit",
+    "artist": "Kaelen Voss",
+    "genre": "Electronic",
+    "duration": 234
+  },
+  {
+    "id": "song-02",
+    "title": "Velvet Horizon",
+    "artist": "Nora Lindholm",
+    "genre": "Indie",
+    "duration": 208
+  },
+  {
+    "id": "song-03",
+    "title": "Rain Over Shibuya",
+    "artist": "Sora Tanaka",
+    "genre": "Lo-Fi",
+    "duration": 186
+  },
+  {
+    "id": "song-04",
+    "title": "Brass After Hours",
+    "artist": "Miles Sterling Quartet",
+    "genre": "Jazz",
+    "duration": 292
+  },
+  {
+    "id": "song-05",
+    "title": "Silk & Static",
+    "artist": "Amara Cole",
+    "genre": "R&B",
+    "duration": 219
+  },
+  {
+    "id": "song-06",
+    "title": "Concrete Echoes",
+    "artist": "Helios Drift",
+    "genre": "Ambient",
+    "duration": 314
+  },
+  {
+    "id": "song-07",
+    "title": "Emerald Pulse",
+    "artist": "Kaelen Voss",
+    "genre": "Electronic",
+    "duration": 247
+  },
+  {
+    "id": "song-08",
+    "title": "Paper Lanterns",
+    "artist": "The Quiet Harbour",
+    "genre": "Indie",
+    "duration": 225
+  },
+  {
+    "id": "song-09",
+    "title": "Coffeehouse Tape 04",
+    "artist": "Milo & Kazu",
+    "genre": "Lo-Fi",
+    "duration": 164
+  },
+  {
+    "id": "song-10",
+    "title": "Blue Note Solitude",
+    "artist": "Clara Vance Trio",
+    "genre": "Jazz",
+    "duration": 276
+  },
+  {
+    "id": "song-11",
+    "title": "Afterglow Fever",
+    "artist": "Devon Brooks",
+    "genre": "R&B",
+    "duration": 203
+  },
+  {
+    "id": "song-12",
+    "title": "Glass Observatory",
+    "artist": "Northbound Field",
+    "genre": "Ambient",
+    "duration": 342
+  },
+  {
+    "id": "song-13",
+    "title": "Subterranean Bloom",
+    "artist": "Lumen Theory",
+    "genre": "Electronic",
+    "duration": 258
+  },
+  {
+    "id": "song-14",
+    "title": "Cedar & Strings",
+    "artist": "Nora Lindholm",
+    "genre": "Indie",
+    "duration": 195
+  },
+  {
+    "id": "song-15",
+    "title": "Late Train to Kyoto",
+    "artist": "Sora Tanaka",
+    "genre": "Lo-Fi",
+    "duration": 179
+  },
+  {
+    "id": "song-16",
+    "title": "Amber Smoke",
+    "artist": "Miles Sterling Quartet",
+    "genre": "Jazz",
+    "duration": 261
+  },
+  {
+    "id": "song-17",
+    "title": "Nocturne in Gold",
+    "artist": "Amara Cole",
+    "genre": "R&B",
+    "duration": 240
+  },
+  {
+    "id": "song-18",
+    "title": "Still Water Signal",
+    "artist": "Helios Drift",
+    "genre": "Ambient",
+    "duration": 289
+  }
+]
